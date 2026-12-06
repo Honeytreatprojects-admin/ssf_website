@@ -3,23 +3,103 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Read the Samson Soyebi Foundation Data Privacy Policy.">
 <title>Data Privacy Policy — Samson Soyebi Foundation</title>
+<meta name="description" content="How the Samson Soyebi Foundation collects, uses and protects your personal data. Read the policy online or download the PDF.">
+<link rel="canonical" href="https://samsonsoyebi.com/privacy-policy">
+<link rel="icon" type="image/png" sizes="64x64" href="/images/favicon-64.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samson Soyebi Foundation">
+<meta property="og:title" content="Data Privacy Policy — Samson Soyebi Foundation">
+<meta property="og:description" content="How the Samson Soyebi Foundation collects, uses and protects your personal data. Read the policy online or download the PDF.">
+<meta property="og:url" content="https://samsonsoyebi.com/privacy-policy">
+<meta property="og:image" content="https://samsonsoyebi.com/images/og-image.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="608">
+<meta property="og:image:alt" content="Samson Soyebi Foundation team handing out food packages at a community outreach in Lagos">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="shared.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" media="print" onload="this.media='all';this.onload=null;" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap"></noscript>
 <style>
-  .privacy-content { background: var(--ssf-cream); }
-  .privacy-document { max-width: 1040px; margin: 0 auto; }
-  .privacy-document-tools { display: flex; justify-content: flex-end; margin-bottom: 16px; }
-  .privacy-document-tools a { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 8px; background: var(--ssf-green); color: white; font-weight: 600; text-decoration: none; }
-  .privacy-document-tools a:hover { background: var(--ssf-green-light); }
-  .privacy-document iframe { display: block; width: 100%; height: min(82vh, 1100px); min-height: 620px; border: 1px solid var(--ssf-border); border-radius: 12px; background: white; }
-  .privacy-document-fallback { margin: 14px 0 0; color: var(--ssf-muted); font-size: 14px; line-height: 1.7; }
-  .privacy-document-fallback a { color: var(--ssf-green); font-weight: 600; }
-  @media (max-width: 600px) { .privacy-document iframe { height: 75vh; min-height: 520px; } }
+  .pp-wrap { background: var(--ssf-cream); padding: 64px 6% 88px; }
+  .pp-inner { max-width: 880px; margin: 0 auto; }
+
+  /* Top bar: version + download */
+  .pp-meta {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    background: white; border: 1px solid var(--ssf-border); border-radius: 12px; padding: 16px 20px; margin-bottom: 32px;
+  }
+  .pp-meta-text { font-size: 14px; color: var(--ssf-muted); line-height: 1.6; }
+  .pp-meta-text strong { color: var(--ssf-text); }
+  .pp-download {
+    display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 8px;
+    background: var(--ssf-green); color: white; font-weight: 600; font-size: 14px; text-decoration: none; white-space: nowrap;
+  }
+  .pp-download:hover { background: var(--ssf-green-light); }
+  .pp-download svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+  /* Headings */
+  .pp-heading { font-family: var(--font-display); font-size: 28px; font-weight: 700; color: var(--ssf-text); margin: 0 0 8px; }
+  .pp-sub { font-size: 15px; color: var(--ssf-muted); line-height: 1.7; margin: 0 0 24px; }
+
+  /* Summary cards */
+  .pp-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 18px; }
+  .pp-card { background: white; border: 1px solid var(--ssf-border); border-radius: 12px; padding: 20px 22px; }
+  .pp-card h3 { font-family: var(--font-body); font-size: 16px; font-weight: 600; color: var(--ssf-green); margin: 0 0 8px; }
+  .pp-card p { font-size: 14.5px; line-height: 1.7; color: var(--ssf-text); margin: 0; }
+  .pp-card a { color: var(--ssf-green); font-weight: 600; }
+  .pp-note { font-size: 13.5px; color: var(--ssf-muted); line-height: 1.6; margin: 0 0 48px; }
+
+  /* Full policy */
+  .pp-full-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+  .pp-toggle-all {
+    font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--ssf-green);
+    background: white; border: 1px solid var(--ssf-border); border-radius: 8px; padding: 9px 14px; cursor: pointer;
+  }
+  .pp-toggle-all:hover { border-color: var(--ssf-green-light); }
+  .pp-article {
+    background: white; border: 1px solid var(--ssf-border); border-radius: 12px; margin-bottom: 10px;
+    scroll-margin-top: calc(var(--nav-h) + 16px);
+  }
+  .pp-article > summary {
+    list-style: none; cursor: pointer; display: flex; align-items: center; gap: 14px;
+    padding: 16px 20px; font-size: 16px; font-weight: 600; color: var(--ssf-text); line-height: 1.4;
+  }
+  .pp-article > summary::-webkit-details-marker { display: none; }
+  .pp-article > summary:hover { color: var(--ssf-green); }
+  .pp-article > summary:focus-visible { outline: 2px solid var(--ssf-green); outline-offset: 2px; border-radius: 12px; }
+  .pp-num { flex-shrink: 0; min-width: 78px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ssf-gold-text); }
+  .pp-title { flex: 1; }
+  .pp-chev { flex-shrink: 0; width: 18px; height: 18px; color: var(--ssf-muted); transition: transform .2s; }
+  .pp-article[open] > summary .pp-chev { transform: rotate(180deg); }
+  .pp-article[open] > summary { border-bottom: 1px solid var(--ssf-border); }
+  .pp-article.is-closing > summary .pp-chev { transform: rotate(0deg); }
+  .pp-body { padding: 18px 20px 6px; }
+  .pp-body p, .pp-body li { font-size: 15px; line-height: 1.75; color: var(--ssf-text); }
+  .pp-body p { margin: 0 0 14px; }
+  .pp-body ul, .pp-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .pp-body li { margin-bottom: 6px; }
+  .pp-body a { color: var(--ssf-green); font-weight: 600; }
+
+  /* Tables */
+  .pp-table-wrap { overflow-x: auto; margin: 0 0 14px; border: 1px solid var(--ssf-border); border-radius: 10px; -webkit-overflow-scrolling: touch; }
+  .pp-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 13.5px; line-height: 1.6; }
+  .pp-table th { background: var(--ssf-charcoal); color: white; text-align: left; padding: 10px 12px; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; font-weight: 600; }
+  .pp-table td { padding: 10px 12px; border-top: 1px solid var(--ssf-border); vertical-align: top; color: var(--ssf-text); }
+  .pp-table tbody tr:nth-child(even) td { background: #fbfaf6; }
+
+  @media (max-width: 700px) {
+    .pp-wrap { padding: 44px 5% 64px; }
+    .pp-cards { grid-template-columns: 1fr; }
+    .pp-heading { font-size: 23px; }
+    .pp-article > summary { padding: 14px 16px; font-size: 15px; gap: 10px; flex-wrap: wrap; }
+    .pp-num { min-width: 0; width: 100%; order: -1; margin-bottom: -6px; }
+    .pp-body { padding: 16px 16px 4px; }
+    .pp-meta { padding: 14px 16px; }
+  }
 </style>
 </head>
 <body data-page="privacy">
@@ -29,21 +109,407 @@
       <div class="page-hero-breadcrumb"><a href="index">Home</a><span>/</span><strong>Privacy Policy</strong></div>
       <span class="page-hero-tag">Your Privacy</span>
       <h1>Data Privacy <em>Policy</em></h1>
-      <p>The Samson Soyebi Foundation policy for handling personal data.</p>
+      <p>How the Samson Soyebi Foundation collects, uses and protects your personal data.</p>
     </div>
   </section>
-  <section class="content-section privacy-content" aria-label="Samson Soyebi Foundation Data Privacy Policy">
-    <div class="privacy-document">
-      <div class="privacy-document-tools">
-        <a href="Samson_Soyebi_Foundation_Data_Privacy_Policy.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open the Data Privacy Policy PDF in a new tab">Open or download PDF</a>
+
+  <div class="pp-wrap">
+    <div class="pp-inner">
+
+      <div class="pp-meta">
+        <div class="pp-meta-text">
+          <strong>Website and Programmes Data Privacy Policy</strong><br>
+          Version 1.0 · Effective 25 November 2026 · Ref. SSF-DPP-POL-001
+        </div>
+        <a class="pp-download" href="Samson_Soyebi_Foundation_Data_Privacy_Policy.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+          Download PDF (160 KB)
+        </a>
       </div>
-      <iframe src="Samson_Soyebi_Foundation_Data_Privacy_Policy.pdf" title="Samson Soyebi Foundation Data Privacy Policy PDF">
-        <p>Your browser cannot display the policy inline. <a href="Samson_Soyebi_Foundation_Data_Privacy_Policy.pdf">Open the Data Privacy Policy PDF</a>.</p>
-      </iframe>
-      <p class="privacy-document-fallback">If the document does not appear above, <a href="Samson_Soyebi_Foundation_Data_Privacy_Policy.pdf">open or download the PDF</a>.</p>
+
+      <!-- ── SUMMARY ── -->
+      <h2 class="pp-heading">The short version</h2>
+      <p class="pp-sub">A plain-English overview of our policy. The full policy below is the official text.</p>
+
+      <div class="pp-cards">
+        <div class="pp-card">
+          <h3>Who we are</h3>
+          <p>The Samson Soyebi Foundation, 9A Bankole Street, Isheri–Magodo Phase 1, Lagos. We are responsible for the personal data described in this policy, under the Nigeria Data Protection Act 2023.</p>
+        </div>
+        <div class="pp-card">
+          <h3>What we collect</h3>
+          <p>The details you give us when you contact us, apply for a programme, donate, volunteer or join our events. For example your name, contact details, age, background and application information.</p>
+        </div>
+        <div class="pp-card">
+          <h3>Why we use it</h3>
+          <p>To reply to you, assess applications, run our programmes, process donations and receipts, and meet our legal duties. We mostly rely on your consent, which you can withdraw at any time.</p>
+        </div>
+        <div class="pp-card">
+          <h3>Who we share it with</h3>
+          <p>Only those who help us deliver our work, such as Honeytreat Trade Academy for some applications, universities you apply to, and our payment processor. <strong>We never sell your data.</strong></p>
+        </div>
+        <div class="pp-card">
+          <h3>Children</h3>
+          <p>Our programmes are for adults aged 18 and over. Where our work involves children, we use their information, photos or videos only with a parent's or guardian's consent.</p>
+        </div>
+        <div class="pp-card">
+          <h3>How long we keep it</h3>
+          <p>Only as long as needed. For example, unsuccessful applications for 12 months and donation records for at least 6 years. See <a href="#article-14">Article 14</a>.</p>
+        </div>
+        <div class="pp-card">
+          <h3>Your rights</h3>
+          <p>You can ask to see, correct or delete your data, object to its use, or withdraw consent. We aim to reply within one month. You can also complain to the Nigeria Data Protection Commission.</p>
+        </div>
+        <div class="pp-card">
+          <h3>Contact us</h3>
+          <p>Email our Data Protection Officer at <a href="mailto:dpo@samsonsoyebi.com">dpo@samsonsoyebi.com</a>, or write to the Data Protection Officer at our Lagos address.</p>
+        </div>
+      </div>
+      <p class="pp-note">This summary is for convenience only. If anything in it differs from the full policy, the full policy applies.</p>
+
+      <!-- ── FULL POLICY ── -->
+      <div class="pp-full-head">
+        <div>
+          <h2 class="pp-heading">Full policy</h2>
+          <p class="pp-sub" style="margin:0;">Select a section to read it.</p>
+        </div>
+        <button type="button" class="pp-toggle-all" id="ppToggleAll" aria-controls="ppArticles">Expand all</button>
+      </div>
+
+      <div id="ppArticles">
+
+        <details class="pp-article" id="preamble">
+          <summary><span class="pp-num">Preamble</span><span class="pp-title">Introduction</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>This Data Privacy Policy (“Policy”) governs how the Samson Soyebi Foundation (“SSF”, “the Foundation”, “we”, “us” or “our”), a non-profit organisation committed to empowering young people through education, skills acquisition, entrepreneurship and community support, processes the personal data of visitors to our website (samsonsoyebi.com), donors and prospective donors, programme applicants, beneficiaries and alumni, scholarship recipients, volunteers and mentors, partners, prospective employees and other data subjects who interact with us through our website, programmes, events and related digital platforms.</p>
+            <p>In line with the provisions of the Nigeria Data Protection Act (NDPA), 2023, the Nigeria Data Protection Act General Application and Implementation Directive (GAID) 2025, and other applicable data privacy laws, the Foundation maintains the privacy principles set out below, which govern how we collect, use, record, organise, structure, store, adapt, retrieve, disclose, disseminate, combine, restrict, erase or otherwise process your personal data.</p>
+            <p>Because many of our programmes serve young people, women and persons in vulnerable circumstances, we hold ourselves to a high standard of care in handling the personal data entrusted to us.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-1">
+          <summary><span class="pp-num">Article 1</span><span class="pp-title">Our Guiding Principles on Data Processing</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>In processing your personal data, the Foundation adheres to the following principles. We ensure that personal data is:</p>
+            <ol>
+              <li>Processed in a fair, lawful and transparent manner;</li>
+              <li>Collected for specified, explicit and legitimate purposes, and not further processed in a manner incompatible with those purposes;</li>
+              <li>Adequate, relevant and limited to what is necessary for the purposes for which it is collected or processed;</li>
+              <li>Retained for no longer than is necessary to fulfil the purposes for which it was collected;</li>
+              <li>Accurate, complete and, where necessary, kept up to date; and</li>
+              <li>Processed in a manner that ensures appropriate security, including protection against unauthorised or unlawful processing, loss, destruction or damage.</li>
+            </ol>
+            <p>We are committed to accountability and to upholding the confidentiality, integrity and availability of your personal data at all times.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-2">
+          <summary><span class="pp-num">Article 2</span><span class="pp-title">Our Identity and Role as Data Controller</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Samson Soyebi Foundation is a registered non-governmental organisation with its headquarters at 9A Bankole Street, Isheri–Magodo Phase 1, Lagos, Nigeria. For the purposes of the NDPA, the Foundation is the data controller of the personal data described in this Policy.</p>
+            <p>The Foundation is an associated entity of Honeytreat Group. Some programme applications, particularly for the Trade &amp; Skills Academy and Digital Skills for All programmes, are submitted through the website of Honeytreat Trade Academy (“HTA”). Where this occurs, the personal data you submit may be shared between the Foundation and HTA for the purpose of assessing your application and delivering the programme. Each entity is responsible for its own processing, and HTA’s privacy notice applies to processing carried out on its platform. Where the Foundation and HTA jointly determine the purposes and means of processing, we will document our respective responsibilities and make the essence of that arrangement available to you on request.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-3">
+          <summary><span class="pp-num">Article 3</span><span class="pp-title">Legal and Regulatory Framework</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Our processing of personal data is guided by the NDPA 2023 and the GAID 2025 and, as applicable, by:</p>
+            <ul>
+              <li>Section 37 of the Constitution of the Federal Republic of Nigeria, 1999 (as amended), which guarantees the right to privacy;</li>
+              <li>The Cybercrimes (Prohibition, Prevention, etc.) Act, 2015 (as amended), including its provisions on the retention and protection of data;</li>
+              <li>The Companies and Allied Matters Act (CAMA), 2020, in particular its provisions on incorporated trustees, record-keeping and annual returns;</li>
+              <li>The Money Laundering (Prevention and Prohibition) Act, 2022 and the Terrorism (Prevention and Prohibition) Act, 2022, and related regulations on the prevention of money laundering and terrorism financing;</li>
+              <li>Applicable Nigerian tax laws and regulations governing receipts, records and returns;</li>
+              <li>The Child’s Rights Act, 2003 and corresponding state laws on the protection of children;</li>
+              <li>The Labour Act and other employment-related laws, in respect of staff and recruitment data; and</li>
+            </ul>
+            <p>Where there is any conflict between this Policy and applicable law, the law prevails.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-4">
+          <summary><span class="pp-num">Article 4</span><span class="pp-title">Consent of the Data Subject</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Except where another lawful basis applies, your consent is central to our processing of your personal data. Consent must be freely given, specific, informed and unambiguous. We do not infer consent from silence, pre-ticked boxes or inactivity, and we keep a record of the consent we rely on.</p>
+            <p>You have the right to give, withhold or withdraw your consent at any time, including by adjusting your cookie preferences, unsubscribing from our newsletter or writing to our Data Protection Officer. Withdrawing consent is as easy as giving it and does not affect the lawfulness of processing carried out before withdrawal.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-5">
+          <summary><span class="pp-num">Article 5</span><span class="pp-title">Scope of Data Processing</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Depending on your engagement with the Foundation’s website, programmes and activities, we process your personal data as set out below:</p>
+            <div class="pp-table-wrap">
+              <table class="pp-table">
+                <thead><tr><th scope="col">S/N</th><th scope="col">Purpose of collection</th><th scope="col">Type of data</th><th scope="col">Lawful basis</th></tr></thead>
+                <tbody>
+                  <tr><td>1</td><td>Website Enquiries, Contact Form and Newsletter</td><td>Name, email address, phone number, organisation, nature of enquiry, how you heard about us, newsletter preferences.</td><td>CONSENT. You may withdraw consent and unsubscribe at any time.</td></tr>
+                  <tr><td>2</td><td>Donations and Fundraising</td><td>Name, email address, phone number, donation amount and designated programme, transaction reference, anonymity preference (card/payment data is processed by our licensed payment processor, not stored by us).</td><td>CONSENT; CONTRACT where a monthly or annual gift is set up; LEGAL OBLIGATION for receipts, tax and anti-money laundering records; LEGITIMATE INTEREST for donor stewardship.</td></tr>
+                  <tr><td>3</td><td>Programme Applications and Selection (Trade &amp; Skills Academy, Quality Education Pathways, Digital Skills for All, Future Leaders Initiative, Women &amp; Youth Inclusion, Feed A Friend, Youth Entrepreneur Fund)</td><td>Name, date of birth/age, gender (where relevant to programme eligibility), contact details, state or community of residence, educational and employment background, business information, referees, supporting documents and personal statements.</td><td>CONSENT and steps taken at your request prior to entering into a contract.</td></tr>
+                  <tr><td>4</td><td>Programme Delivery, Scholarships, Grants and Mentorship</td><td>Attendance and assessment records, certification, mentoring notes, academic records, bank details for stipends or grants, emergency contact details, and (for education pathways) admission, passport and visa support documents.</td><td>CONTRACT or steps prior to a contract; CONSENT (including for transfers to institutions abroad); LEGITIMATE INTEREST for programme administration and safeguarding.</td></tr>
+                  <tr><td>5</td><td>Community Outreach and Events (including Feed A Friend)</td><td>Name, phone number, community or address, household or support needs information, attendance records, photographs and video.</td><td>CONSENT; LEGITIMATE INTEREST for delivering and accounting for outreach activities.</td></tr>
+                  <tr><td>6</td><td>Impact Measurement, Alumni Network and Reporting</td><td>Post-programme outcomes (such as employment or business status), alumni contact details, testimonials, photographs and videos.</td><td>CONSENT for publication and alumni communication; LEGITIMATE INTEREST for aggregated and anonymised impact reporting to funders and partners.</td></tr>
+                  <tr><td>7</td><td>Volunteers, Mentors and Partners</td><td>Name, contact details, professional background, CV, organisation and role, availability.</td><td>CONSENT and steps taken prior to a contract or partnership.</td></tr>
+                  <tr><td>8</td><td>Careers and Recruitment</td><td>Name, phone number, email address, CV/resume, educational and employment history, referees.</td><td>CONSENT and steps taken at your request prior to entering into a contract.</td></tr>
+                  <tr><td>9</td><td>Website Analytics and Cookies</td><td>IP address, device/browser information, pages visited, time spent on site, referral source.</td><td>CONSENT for non-essential cookies; LEGITIMATE INTEREST for strictly necessary cookies and site security.</td></tr>
+                  <tr><td>10</td><td>Social Media Engagement</td><td>Public handles, comments, messages and tagged content on our Facebook, X, Instagram and LinkedIn pages.</td><td>LEGITIMATE INTEREST; CONSENT where we republish your content.</td></tr>
+                  <tr><td>11</td><td>Security of Premises and Systems</td><td>Visitor logs, CCTV images (where deployed at our premises), IP address, login records.</td><td>LEGITIMATE INTEREST / LEGAL OBLIGATION. For the safety of persons, property and our systems.</td></tr>
+                  <tr><td>12</td><td>Legal, Regulatory and Due Diligence Compliance</td><td>Name, contact details, transaction records, and information required for donor and partner due diligence, sanctions screening and statutory reporting.</td><td>LEGAL OBLIGATION. Where required under CAMA 2020, tax, anti-money laundering or other applicable Nigerian law.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Where we rely on legitimate interests, we have assessed that those interests are not overridden by your fundamental rights and freedoms, and you may object to the processing as set out in <a href="#article-8">Article 8</a>.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-6">
+          <summary><span class="pp-num">Article 6</span><span class="pp-title">Sensitive Personal Data and Vulnerable Data Subjects</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Certain information about you is sensitive personal data under the NDPA, including data relating to health or disability, religious or philosophical beliefs, race or ethnic origin, political opinions, trade union membership, sex life, and genetic or biometric data. We do not request this information unless it is necessary, for example to make reasonable adjustments for a participant with a disability. Where we do, we process it only with your explicit consent or on another ground permitted by section 30 of the NDPA, restrict access to those staff who need it, and apply enhanced security.</p>
+            <p>Many of our beneficiaries are young people, women or persons in vulnerable circumstances. We treat them as potentially vulnerable data subjects: we collect only what is necessary to assess eligibility and deliver support, we carry out a data protection impact assessment before introducing any high-risk processing, and we avoid publishing information that could expose anyone to stigma, discrimination or harm.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-7">
+          <summary><span class="pp-num">Article 7</span><span class="pp-title">Children’s Data</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Our programmes are generally open to adults aged 18 and above, and we do not knowingly collect personal data from persons under 18 through our website or programme applications. Where our activities involve a child, such as a school visit, orphanage outreach, community outreach or an event attended by minors, we will process the child’s personal data only with the verifiable consent of a parent or legal guardian, using appropriate age-verification and consent mechanisms as required by section 31 of the NDPA, and always in the child’s best interests. We do not publish the name, photograph or video of a child without that consent.</p>
+            <p>If you believe that a child has provided us with personal data without proper consent, please contact our Data Protection Officer so that we can delete it.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-8">
+          <summary><span class="pp-num">Article 8</span><span class="pp-title">Rights of Data Subjects</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Foundation respects your privacy rights. Subject to applicable exceptions under the NDPA, you have the following rights in relation to your personal data:</p>
+            <ul>
+              <li>Right to be Informed</li>
+              <li>Right of Access</li>
+              <li>Right to Rectification</li>
+              <li>Right to Restrict Processing</li>
+              <li>Right to Object to Processing (including, at any time, to direct marketing)</li>
+              <li>Right to Data Portability</li>
+              <li>Right to Erasure (“Right to be Forgotten”)</li>
+              <li>Right in Relation to Automated Decision-Making (which entitles you to request human intervention)</li>
+              <li>Right to Withdraw Consent at any time, without affecting the lawfulness of processing carried out before withdrawal</li>
+              <li>Right to Lodge a Complaint with the Nigeria Data Protection Commission (NDPC)</li>
+            </ul>
+            <p>To exercise any of these rights, please contact our Data Protection Officer as provided in <a href="#article-17">Article 17</a>. We may need to verify your identity before acting on a request. We will respond without undue delay and, where practicable, within one (1) month of receiving a verifiable request, or within such other period as the NDPA and the GAID prescribe, and we do not ordinarily charge a fee. Where we are unable to comply in full, for instance because the law requires us to keep certain records, we will tell you why.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-9">
+          <summary><span class="pp-num">Article 9</span><span class="pp-title">Withholding Personal Data</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Certain personal data is required for the Foundation to assess a programme application, award a scholarship or grant, process a donation or issue a receipt, or meet a legal obligation. Where you withhold such data, it may not be possible for us to complete the relevant application, disbursement or service. For further clarification, please contact our Data Protection Officer as provided in <a href="#article-17">Article 17</a> below.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-10">
+          <summary><span class="pp-num">Article 10</span><span class="pp-title">Publication of Beneficiary, Donor and Media Information</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Foundation shares stories of impact on its website and social media channels, including lists of scholarship beneficiaries, testimonials, photographs and videos. We publish the name, institution, photograph, testimonial or other identifiable information of a beneficiary, volunteer, alumnus or donor only with their prior, specific and informed consent, recorded in writing or electronically. Donors may choose to give anonymously, in which case we will not publish their name or gift details. Where a story can be told without identifying anyone, we use aggregated or anonymised data.</p>
+            <p>You may withdraw your consent to publication at any time by contacting our Data Protection Officer, and we will remove the relevant content from our website and channels within a reasonable time. We are, however, unable to recall content already shared by third parties or printed materials already distributed.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-11">
+          <summary><span class="pp-num">Article 11</span><span class="pp-title">Transfer of Data to Third Parties</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Foundation may share your personal data with trusted third parties who provide services on our behalf or work with us to deliver our programmes, relying on the applicable lawful basis for such processing. These include:</p>
+            <ul>
+              <li>Honeytreat Group entities, including Honeytreat Trade Academy, where programme applications or training are administered through them;</li>
+              <li>Training, education and industry partners, including universities, colleges and prospective employers, to whom we refer or place participants (shared with your knowledge and, where required, your consent);</li>
+              <li>Payment processors, banks and financial institutions that process donations, grants and stipends;</li>
+              <li>Website hosting, cloud storage, IT, analytics, communications and marketing service providers;</li>
+              <li>Professional advisers, auditors, funders and corporate partners (who receive aggregated data except where identifiable data is necessary and lawful); and</li>
+              <li>Regulators, law enforcement agencies and other public authorities, where required by law.</li>
+            </ul>
+            <p>We do not sell your personal data. Every processor we engage is bound by a written data processing agreement requiring it to process personal data only on our instructions and to protect it appropriately. Where sharing depends on your consent (for example, publication or marketing partners), you may decline or withdraw consent at any time, including by unsubscribing from relevant communications.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="cookies">
+          <summary><span class="pp-num">Article 12</span><span class="pp-title">Technical Information and Cookies</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Our website is designed to collect certain technical information from visitors, including your IP address and other information that your browser typically shares with sites you visit. This helps us understand how our website is used and to tailor your experience.</p>
+            <p>“Cookies” are small text files placed on your device when you browse our website. They help remember your preferences and improve your browsing experience over time. Strictly necessary cookies, which the website needs in order to function securely, are used without consent. All other cookies, including analytics cookies, are placed only after you consent through our cookie banner, and you may change your choice at any time. We have implemented appropriate security safeguards to ensure that cookies used on our website do not compromise your privacy rights under the NDPA. You may also manage or disable cookies through your browser settings; please note that some website features may not function properly if cookies are disabled.</p>
+            <p>Card details entered when you donate are handled by our licensed payment processor and are not stored by the Foundation.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-13">
+          <summary><span class="pp-num">Article 13</span><span class="pp-title">Personal Data Security, Integrity and Breach Notification</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Foundation employs appropriate technical and organisational measures to safeguard your personal data against cyber-attacks, unauthorised access, loss, alteration or destruction. These include encryption of data transmitted through our website, access controls limiting data to those who need it, confidentiality undertakings for staff, volunteers and mentors, and training on data protection obligations. We conduct periodic reviews of our processes, carry out data protection impact assessments where required, and require appropriate contractual safeguards from third-party service providers.</p>
+            <p>Where a personal data breach is likely to result in a risk to the rights and freedoms of individuals, we will notify the NDPC within seventy-two (72) hours of becoming aware of it. Where the breach is likely to result in a high risk to you, we will also communicate it to you immediately, describing its nature, its likely consequences and the steps we have taken to address it.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-14">
+          <summary><span class="pp-num">Article 14</span><span class="pp-title">Purpose and Storage Limitation</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The purpose for which personal data is collected determines how long it is retained. We retain personal data only for as long as is reasonably necessary to fulfil the purpose for which it was collected, to meet legal or regulatory requirements, or to resolve disputes, after which it is securely deleted or anonymised. Our indicative retention periods are as follows:</p>
+            <div class="pp-table-wrap">
+              <table class="pp-table">
+                <thead><tr><th scope="col">Data category</th><th scope="col">Indicative retention period</th><th scope="col">Reason</th></tr></thead>
+                <tbody>
+                  <tr><td>Donation and financial records</td><td>At least six (6) years after the end of the financial year concerned</td><td>Accounting, tax and anti-money laundering record-keeping obligations.</td></tr>
+                  <tr><td>Unsuccessful programme applications</td><td>Twelve (12) months after the decision</td><td>To address queries and allow re-application.</td></tr>
+                  <tr><td>Participant, scholarship and grant records</td><td>Duration of the programme plus six (6) years</td><td>Audit, verification of awards and funder reporting.</td></tr>
+                  <tr><td>Alumni network details; published testimonials and images</td><td>Until you withdraw your consent</td><td>Consent.</td></tr>
+                  <tr><td>Volunteer and mentor records</td><td>Two (2) years after last engagement</td><td>Administration and references.</td></tr>
+                  <tr><td>Unsuccessful job applications</td><td>Twelve (12) months, or longer only with your consent</td><td>Handling queries and future vacancies.</td></tr>
+                  <tr><td>Newsletter subscriptions</td><td>Until you unsubscribe</td><td>Consent.</td></tr>
+                  <tr><td>Website analytics data</td><td>Up to fourteen (14) months</td><td>Site improvement.</td></tr>
+                  <tr><td>CCTV and visitor logs</td><td>Up to ninety (90) days, unless needed for an investigation</td><td>Safety and security.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Where the law requires a longer period (for example, for statutory, accounting or tax purposes), the longer period applies.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-15">
+          <summary><span class="pp-num">Article 15</span><span class="pp-title">Caveat on Website Links</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Our website and social media pages may contain links to third-party websites, including the website of Honeytreat Trade Academy and our payment processor’s secure payment page. Except as expressly stated, this Policy does not extend to those third-party websites, and we encourage you to review the privacy policies of any external site you visit.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-16">
+          <summary><span class="pp-num">Article 16</span><span class="pp-title">Cross-Border Transfers</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Foundation operates in Nigeria, supports participants seeking admission to universities in the United Kingdom, Europe, Canada and elsewhere, and may engage service providers within or outside Nigeria for services including:</p>
+            <ul>
+              <li>Internet connectivity and hosting providers</li>
+              <li>Cloud storage providers</li>
+              <li>Payment processors and financial institutions</li>
+              <li>Data analytics and marketing service providers</li>
+              <li>IT security and data protection service providers</li>
+              <li>Universities, admissions and visa service providers</li>
+              <li>Professional advisers, auditors and regulators</li>
+            </ul>
+            <p>Any cross-border transfer of your personal data will be carried out in accordance with Part VIII of the NDPA (sections 41 to 43), including verification that the recipient jurisdiction, entity or sector maintains an adequate level of data protection, or that appropriate safeguards are in place, or that another basis recognised by the NDPA applies, such as your informed consent or the necessity of the transfer for a contract with you or in your interest. In particular, where you ask us to support an application to an institution abroad, we will transfer your data to that institution on your instructions.</p>
+            <p>Data shared between us and any foreign country protected by appropriate safeguards, and where the UK GDPR applies we comply with its requirements, including those governing international transfers.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-17">
+          <summary><span class="pp-num">Article 17</span><span class="pp-title">Data Protection Officer and Contact</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Foundation has designated a Data Protection Officer (DPO) responsible for overseeing compliance with this Policy and applicable data protection law. Where the Foundation is classified as a data controller or processor of major importance, it registers with the NDPC, maintains a DPO and files annual compliance audit returns as required by the NDPA and the GAID. You may direct any request, question or concern regarding your personal data to:</p>
+            <ul>
+              <li>Email: <a href="mailto:dpo@samsonsoyebi.com">dpo@samsonsoyebi.com</a> (general enquiries: <a href="mailto:info@samsonsoyebi.com">info@samsonsoyebi.com</a>)</li>
+              <li>Post: The Data Protection Officer, Samson Soyebi Foundation, 9A Bankole Street, Isheri–Magodo Phase 1, Lagos.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-18">
+          <summary><span class="pp-num">Article 18</span><span class="pp-title">Remediation</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>Data subjects are encouraged to report any complaint or concern regarding their personal data to our Data Protection Officer. We will take action to address any grievance within a reasonable time, and in any event within the timelines prescribed under the NDPA. Where resolution requires additional time, you will be notified accordingly.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="article-19">
+          <summary><span class="pp-num">Article 19</span><span class="pp-title">Alteration of this Privacy Policy</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Foundation reserves the right to update this Policy from time to time to reflect changes in our practices, legal or regulatory requirements, or to advance data privacy rights. Any material changes will be communicated on our website, together with the updated version number and effective date, and, where appropriate, directly to the persons affected.</p>
+          </div>
+        </details>
+
+        <details class="pp-article" id="notice">
+          <summary><span class="pp-num">Notice</span><span class="pp-title">Important Privacy Notice</span><svg class="pp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="pp-body">
+            <p>The Samson Soyebi Foundation processes personal data in furtherance of its charitable and educational objectives, relying on recognised lawful bases such as consent, contract, legal obligation and legitimate interests. Depending on the nature of your engagement with us, embedded applications or cookies on our website may process your pattern of engagement to provide a more relevant experience. You can manage your cookie settings on our website at any time. We encourage you to review this Policy periodically and to read the privacy notices of every website you visit.</p>
+          </div>
+        </details>
+
+      </div>
     </div>
-  </section>
+  </div>
 </main>
 <script src="shared.js"></script>
+<script>
+  (function () {
+    var articles = Array.prototype.slice.call(document.querySelectorAll('.pp-article'));
+    var btn = document.getElementById('ppToggleAll');
+
+    function syncButton() {
+      var allOpen = articles.every(function (d) { return d.open; });
+      btn.textContent = allOpen ? 'Collapse all' : 'Expand all';
+      btn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+    }
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Slide + fade a section open or closed
+    function setOpen(d, open) {
+      var body = d.querySelector('.pp-body');
+      if (d._anim) { d._anim.cancel(); d._anim = null; }
+      d.classList.remove('is-closing');
+      if (reduceMotion || !body.animate) { d.open = open; return; }
+
+      var cs, start, end;
+      body.style.overflow = 'hidden';
+      if (open) {
+        d.open = true;
+        cs = getComputedStyle(body);
+        start = { height: '0px', paddingTop: '0px', paddingBottom: '0px', opacity: 0 };
+        end = { height: body.scrollHeight + 'px', paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, opacity: 1 };
+        d._anim = body.animate([start, end], { duration: 350, easing: 'cubic-bezier(.2,.7,.3,1)' });
+      } else {
+        if (!d.open) return;
+        cs = getComputedStyle(body);
+        start = { height: body.offsetHeight + 'px', paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, opacity: 1 };
+        end = { height: '0px', paddingTop: '0px', paddingBottom: '0px', opacity: 0 };
+        d.classList.add('is-closing');
+        d._anim = body.animate([start, end], { duration: 280, easing: 'cubic-bezier(.4,0,.6,1)' });
+      }
+      d._anim.onfinish = function () {
+        if (!open) { d.open = false; d.classList.remove('is-closing'); }
+        body.style.overflow = '';
+        d._anim = null;
+      };
+    }
+
+    articles.forEach(function (d) {
+      d.querySelector('summary').addEventListener('click', function (e) {
+        e.preventDefault();
+        setOpen(d, !d.open || d.classList.contains('is-closing'));
+      });
+    });
+
+    btn.addEventListener('click', function () {
+      var open = !articles.every(function (d) { return d.open && !d.classList.contains('is-closing'); });
+      articles.forEach(function (d) { setOpen(d, open); });
+      btn.textContent = open ? 'Collapse all' : 'Expand all';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    articles.forEach(function (d) { d.addEventListener('toggle', syncButton); });
+
+    // Open the section a link points to, e.g. privacy-policy#cookies or "see Article 17"
+    function openFromHash() {
+      if (!location.hash) return;
+      var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target && target.classList.contains('pp-article')) {
+        target.open = true;
+        target.scrollIntoView();
+      }
+    }
+    window.addEventListener('hashchange', openFromHash);
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      var target = document.getElementById(a.getAttribute('href').slice(1));
+      if (target && target.classList.contains('pp-article')) target.open = true;
+    });
+    openFromHash();
+    syncButton();
+  })();
+</script>
 </body>
 </html>

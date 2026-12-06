@@ -4,6 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Get Involved — Samson Soyebi Foundation</title>
+<meta name="description" content="Donate, volunteer, partner with us or apply for a programme. Find out how you can support young Nigerians with the Samson Soyebi Foundation.">
+<link rel="canonical" href="https://samsonsoyebi.com/get-involved">
+<link rel="icon" type="image/png" sizes="64x64" href="/images/favicon-64.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samson Soyebi Foundation">
+<meta property="og:title" content="Get Involved — Samson Soyebi Foundation">
+<meta property="og:description" content="Donate, volunteer, partner with us or apply for a programme. Find out how you can support young Nigerians with the Samson Soyebi Foundation.">
+<meta property="og:url" content="https://samsonsoyebi.com/get-involved">
+<meta property="og:image" content="https://samsonsoyebi.com/images/og-image.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="608">
+<meta property="og:image:alt" content="Samson Soyebi Foundation team handing out food packages at a community outreach in Lagos">
+<meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared.css">
 <style>
@@ -136,7 +150,7 @@
     <!-- RIGHT: LIVE FORM -->
     <div class="apply-form-card fade-up">
       <div class="form-card-title">Programme Application</div>
-      <div class="form-card-sub">Complete all fields below. Fields marked <span style="color:var(--ssf-gold)">*</span> are required.</div>
+      <div class="form-card-sub">Fields marked <span style="color:var(--ssf-gold)">*</span> are required.</div>
 
       <!-- Error banner -->
       <div id="applyError" style="display:none;padding:14px 18px;background:#fff0f0;border:1.5px solid #ffb3b3;border-radius:10px;margin-bottom:20px;font-size:14px;color:#c0392b;line-height:1.6;">
@@ -152,38 +166,38 @@
 
         <div class="form-row">
           <div class="form-group">
-            <label class="form-label">First Name <span>*</span></label>
-            <input type="text" name="first_name" class="form-input" placeholder="e.g. Adaeze" required>
+            <label class="form-label" for="apply-first-name">First Name <span>*</span></label>
+            <input id="apply-first-name" type="text" name="first_name" class="form-input" placeholder="e.g. Adaeze" required>
           </div>
           <div class="form-group">
-            <label class="form-label">Last Name <span>*</span></label>
-            <input type="text" name="last_name" class="form-input" placeholder="e.g. Okafor" required>
+            <label class="form-label" for="apply-last-name">Last Name <span>*</span></label>
+            <input id="apply-last-name" type="text" name="last_name" class="form-input" placeholder="e.g. Okafor" required>
           </div>
         </div>
         <div class="form-group">
-          <label class="form-label">Email Address <span>*</span></label>
-          <input type="email" name="email" class="form-input" placeholder="you@example.com" required>
+          <label class="form-label" for="apply-email">Email Address <span>*</span></label>
+          <input id="apply-email" type="email" name="email" class="form-input" placeholder="you@example.com" required>
         </div>
         <div class="form-row">
           <div class="form-group">
-            <label class="form-label">Phone Number <span>*</span></label>
-            <input type="tel" name="phone" class="form-input" placeholder="+234 000 000 0000" required>
+            <label class="form-label" for="apply-phone">Phone Number <span>*</span></label>
+            <input id="apply-phone" type="tel" name="phone" class="form-input" placeholder="+234 000 000 0000" required>
           </div>
           <div class="form-group">
-            <label class="form-label">Age</label>
-            <input type="number" name="age" class="form-input" placeholder="e.g. 24" min="16" max="60">
+            <label class="form-label" for="apply-age">Age</label>
+            <input id="apply-age" type="number" name="age" class="form-input" placeholder="e.g. 24" min="16" max="60">
           </div>
         </div>
         <div class="form-group">
-          <label class="form-label">State of Residence <span>*</span></label>
-          <select name="state" class="form-select" required>
+          <label class="form-label" for="apply-state">State of Residence <span>*</span></label>
+          <select id="apply-state" name="state" class="form-select" required>
             <option value="" disabled selected>Select your state</option>
             <option>Abia</option><option>Adamawa</option><option>Akwa Ibom</option><option>Anambra</option><option>Bauchi</option><option>Bayelsa</option><option>Benue</option><option>Borno</option><option>Cross River</option><option>Delta</option><option>Ebonyi</option><option>Edo</option><option>Ekiti</option><option>Enugu</option><option>Gombe</option><option>Imo</option><option>Jigawa</option><option>Kaduna</option><option>Kano</option><option>Katsina</option><option>Kebbi</option><option>Kogi</option><option>Kwara</option><option>Lagos</option><option>Nasarawa</option><option>Niger</option><option>Ogun</option><option>Ondo</option><option>Osun</option><option>Oyo</option><option>Plateau</option><option>Rivers</option><option>Sokoto</option><option>Taraba</option><option>Yobe</option><option>Zamfara</option><option>FCT – Abuja</option>
           </select>
         </div>
         <div class="form-group">
-          <label class="form-label">Programme of Interest <span>*</span></label>
-          <select name="programme" class="form-select" required>
+          <label class="form-label" for="apply-programme">Programme of Interest <span>*</span></label>
+          <select id="apply-programme" name="programme" class="form-select" required>
             <option value="" disabled selected>Select a programme</option>
             <option>Trade &amp; Skills Academy</option>
             <option>Global Education Pathways</option>
@@ -194,8 +208,16 @@
           </select>
         </div>
         <div class="form-group">
-          <label class="form-label">Tell Us About Yourself <span>*</span></label>
-          <textarea name="about" class="form-textarea" placeholder="Briefly describe your background, goals, and why you are applying for this programme..." required style="min-height:130px;"></textarea>
+          <label class="form-label" for="apply-about">Tell Us About Yourself <span>*</span></label>
+          <textarea id="apply-about" name="about" class="form-textarea" placeholder="Briefly describe your background, goals, and why you are applying for this programme..." required style="min-height:130px;"></textarea>
+        </div>
+
+        <div class="form-group" style="display:flex;align-items:flex-start;gap:12px;">
+          <input type="checkbox" id="applyConsent" name="privacy_consent" value="Agreed to Privacy Policy v1.0" required
+            style="margin-top:3px;accent-color:var(--ssf-green);width:16px;height:16px;flex-shrink:0;">
+          <label for="applyConsent" style="font-size:13px;color:var(--ssf-muted);line-height:1.6;cursor:pointer;">
+            I agree to the Samson Soyebi Foundation using the details I have given to assess my application and contact me about it, as described in the <a href="privacy-policy" target="_blank" rel="noopener" style="color:var(--ssf-green);font-weight:600;">Privacy Policy</a>. <span style="color:var(--ssf-gold)">*</span>
+          </label>
         </div>
 
         <!-- Sending indicator -->
