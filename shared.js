@@ -4,7 +4,7 @@ const NAV_HTML = `
 <nav id="nav">
   <a href="index" class="nav-logo">
     <div class="nav-logo-mark" style="background:transparent;border-radius:0;width:48px;height:48px;overflow:visible;">
-      <img src="images/ssf_logo.jpg" alt="SSF Logo" style="width:48px;height:48px;object-fit:contain;border-radius:4px;"/>
+      <img src="images/ssf-logo.webp" alt="SSF Logo" width="48" height="48" style="width:48px;height:48px;object-fit:contain;border-radius:4px;"/>
     </div>
     <div class="nav-logo-text">
       <span>Samson Soyebi</span>
@@ -72,7 +72,7 @@ const STRIP_HTML = `
     <span class="mission-strip-item"><span class="mission-strip-dot"></span>Economic Empowerment</span>
     <span class="mission-strip-item"><span class="mission-strip-dot"></span>Youth Empowerment</span>
     <span class="mission-strip-item"><span class="mission-strip-dot"></span>Skills Development</span>
-    <span class="mission-strip-item"><span class="mission-strip-dot"></span>Entrepreneurship Support</span>
+    <span class="mission-strip-item"><span class="mission-strip-dot"></span>Feed A Friend Initiative</span>
     <span class="mission-strip-item"><span class="mission-strip-dot"></span>Education Access</span>
     <span class="mission-strip-item"><span class="mission-strip-dot"></span>Community Development</span>
     <span class="mission-strip-item"><span class="mission-strip-dot"></span>Leadership Training</span>
@@ -87,7 +87,7 @@ const FOOTER_HTML = `
     <div class="footer-brand">
       <a href="index" class="nav-logo">
         <div class="nav-logo-mark" style="background:transparent;border-radius:0;width:48px;height:48px;overflow:visible;">
-          <img src="images/ssf_logo.jpg" alt="SSF Logo" style="width:48px;height:48px;object-fit:contain;border-radius:4px;"/>
+          <img src="images/ssf-logo.webp" alt="SSF Logo" width="48" height="48" loading="lazy" decoding="async" style="width:48px;height:48px;object-fit:contain;border-radius:4px;"/>
         </div>
         <div class="nav-logo-text">
           <span>Samson Soyebi</span>
@@ -132,14 +132,15 @@ const FOOTER_HTML = `
     <div>
       <div class="footer-col-title">Contact</div>
       <ul class="footer-links">
-        <li><a href="#">Lagos, Nigeria</a></li>
-        <li><a href="#">Southampton, UK</a></li>
+        <li><span class="footer-text">Lagos, Nigeria</span></li>
+        <li><span class="footer-text">Southampton, UK</span></li>
         <li><a href="mailto:samsonsoyebi.foundation@gmail.com">samsonsoyebi.foundation@gmail.com</a></li>
         <li><a href="contact">Send a Message</a></li>
       </ul>
       <div class="footer-col-title" style="margin-top:24px;">Legal</div>
       <ul class="footer-links">
         <li><a href="privacy-policy">Privacy Policy</a></li>
+        <li><a href="cookies">Cookies</a></li>
       </ul>
     </div>
   </div>
@@ -147,8 +148,7 @@ const FOOTER_HTML = `
     <span>© 2026 Samson Soyebi Foundation. All rights reserved. Registered NGO in Nigeria.</span>
     <div class="footer-bottom-links">
       <a href="privacy-policy">Privacy Policy</a>
-      <a href="#">Terms of Use</a>
-      <a href="privacy-policy">Cookie Policy</a>
+      <a href="cookies">Cookies</a>
     </div>
   </div>
 </footer>
@@ -157,6 +157,15 @@ const FOOTER_HTML = `
 document.addEventListener('DOMContentLoaded', () => {
   // Inject nav
   document.body.insertAdjacentHTML('afterbegin', NAV_HTML);
+
+  // Skip link: lets keyboard and screen-reader users jump past the menu
+  const mainTarget = document.querySelector('main') || document.querySelector('.page-hero') || document.querySelector('.hero');
+  if (mainTarget) {
+    if (!mainTarget.id) mainTarget.id = 'main-content';
+    mainTarget.setAttribute('tabindex', '-1');
+    mainTarget.style.outline = 'none';
+    document.body.insertAdjacentHTML('afterbegin', `<a class="skip-link" href="#${mainTarget.id}">Skip to main content</a>`);
+  }
 
   // Inject strip
   const hero = document.querySelector('.page-hero') || document.querySelector('.hero');

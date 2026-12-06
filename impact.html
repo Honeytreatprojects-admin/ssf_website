@@ -4,6 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Our Impact — Samson Soyebi Foundation</title>
+<meta name="description" content="See the Samson Soyebi Foundation&#x27;s work on the ground: orphanage visits, Feed A Friend community support and stories from young Nigerians.">
+<link rel="canonical" href="https://samsonsoyebi.com/impact">
+<link rel="icon" type="image/png" sizes="64x64" href="/images/favicon-64.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samson Soyebi Foundation">
+<meta property="og:title" content="Our Impact — Samson Soyebi Foundation">
+<meta property="og:description" content="See the Samson Soyebi Foundation&#x27;s work on the ground: orphanage visits, Feed A Friend community support and stories from young Nigerians.">
+<meta property="og:url" content="https://samsonsoyebi.com/impact">
+<meta property="og:image" content="https://samsonsoyebi.com/images/og-image.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="608">
+<meta property="og:image:alt" content="Samson Soyebi Foundation team handing out food packages at a community outreach in Lagos">
+<meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared.css">
 <style>
@@ -34,7 +48,7 @@
   }
   .n-plus { font-size: 30px; color: var(--ssf-green-light); }
   .n-label { font-size: 14px; color: rgba(255,255,255,.55); margin-top: 10px; line-height: 1.45; }
-  .n-sublabel { font-size: 11px; color: rgba(255,255,255,.28); margin-top: 5px; letter-spacing: .5px; text-transform: uppercase; }
+  .n-sublabel { font-size: 11px; color: rgba(255,255,255,.6); margin-top: 5px; letter-spacing: .5px; text-transform: uppercase; }
 
   /* ── STORIES ── */
   .stories-section { background: white; }
@@ -82,6 +96,7 @@
     color: var(--ssf-green-light); line-height: .8;
     margin-bottom: 10px; opacity: .45;
   }
+  .story-quote::before { content: "\201C"; }
   .story-text { font-size: 14px; color: var(--ssf-text); line-height: 1.75; font-style: italic; margin-bottom: 18px; }
   .story-author { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--ssf-border); padding-top: 16px; }
   .s-avatar {
@@ -235,7 +250,7 @@
   .caption-location svg { width: 12px; height: 12px; }
   .caption-title { font-family: var(--font-display); font-size: clamp(16px,2vw,22px); font-weight: 700; color: white; line-height: 1.25; }
   .caption-desc { font-size: 13px; color: rgba(255,255,255,.65); margin-top: 5px; line-height: 1.5; }
-  .caption-count { font-family: var(--font-display); font-size: 13px; color: rgba(255,255,255,.45); white-space: nowrap; flex-shrink: 0; }
+  .caption-count { font-family: var(--font-display); font-size: 13px; color: rgba(255,255,255,.75); white-space: nowrap; flex-shrink: 0; }
 
   /* Prev / next arrows */
   .carousel-btn {
@@ -256,6 +271,8 @@
   .carousel-thumbs {
     display: grid; grid-template-columns: repeat(4,1fr); gap: 10px;
   }
+  button.carousel-thumb { display: block; width: 100%; padding: 0; background: none; font: inherit; }
+  button.carousel-thumb:focus-visible { outline: 3px solid var(--ssf-gold-light); outline-offset: 2px; opacity: 1; }
   .carousel-thumb {
     border-radius: 10px; overflow: hidden;
     aspect-ratio: 4/3; cursor: pointer;
@@ -462,10 +479,10 @@
 
     <div class="story-card fade-up">
       <div class="story-top st-1">
-        <img src="images/testifier-1.png" alt="Adebayo Kolawole" class="story-photo">
+        <img src="images/testifier-1.webp" alt="Adebayo Kolawole" class="story-photo" width="700" height="447" loading="lazy" decoding="async">
       </div>
       <div class="story-body">
-        <div class="story-quote">"</div>
+        <div class="story-quote" aria-hidden="true"></div>
         <p class="story-text">The SSF Trade Academy gave me more than skills — it gave me dignity. I now run a team of eight and have secured contracts I never dreamed possible.</p>
         <div class="story-author">
           <div class="s-avatar">AK</div>
@@ -480,10 +497,10 @@
 
     <div class="story-card fade-up">
       <div class="story-top st-2">
-        <img src="images/testifier-2.png" alt="Fatimah Okonkwo" class="story-photo">
+        <img src="images/testifier-2.webp" alt="Fatimah Okonkwo" class="story-photo" width="700" height="420" loading="lazy" decoding="async">
       </div>
       <div class="story-body">
-        <div class="story-quote">"</div>
+        <div class="story-quote" aria-hidden="true"></div>
         <p class="story-text">I was the first in my family to attend university abroad. The Global Education Pathways programme made it possible — application support, funding guidance, everything.</p>
         <div class="story-author">
           <div class="s-avatar">FO</div>
@@ -498,10 +515,10 @@
 
     <div class="story-card fade-up">
       <div class="story-top st-3">
-        <img src="images/testifier-3.png" alt="Emmanuel Musa" class="story-photo">
+        <img src="images/testifier-3.webp" alt="Emmanuel Musa" class="story-photo" width="700" height="425" loading="lazy" decoding="async">
       </div>
       <div class="story-body">
-        <div class="story-quote">"</div>
+        <div class="story-quote" aria-hidden="true"></div>
         <p class="story-text">The Youth Entrepreneur Fund believed in my agri-tech idea when no bank would. Three years on, we're serving 200+ farmers and have closed our first investment round.</p>
         <div class="story-author">
           <div class="s-avatar">EM</div>
@@ -540,7 +557,7 @@
     <div class="carousel-main" data-carousel-main>
 
       <div class="carousel-slide active" data-index="0">
-        <img src="images/orphanage-1.jpg" alt="SSF team with food donations at Sunday Stephen Mirian Orphanage"/>
+        <img src="images/orphanage-1.webp" alt="SSF team with food donations at Sunday Stephen Mirian Orphanage" width="1400" height="1146" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -555,7 +572,7 @@
       </div>
 
       <div class="carousel-slide" data-index="1">
-        <img src="images/orphanage-2.jpg" alt="Food and grocery items donated by SSF to the orphanage"/>
+        <img src="images/orphanage-2.webp" alt="Food and grocery items donated by SSF to the orphanage" width="1400" height="830" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -570,7 +587,7 @@
       </div>
 
       <div class="carousel-slide" data-index="2">
-        <img src="images/orphanage-3.jpg" alt="Children of Sunday Stephen Mirian Orphanage with birthday cake"/>
+        <img src="images/orphanage-3.webp" alt="Children of Sunday Stephen Mirian Orphanage with birthday cake" width="1400" height="1001" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -585,7 +602,7 @@
       </div>
 
       <div class="carousel-slide" data-index="3">
-        <img src="images/orphanage-4.jpg" alt="SSF volunteers with orphanage children during visit"/>
+        <img src="images/orphanage-4.webp" alt="SSF volunteers with orphanage children during visit" width="1400" height="976" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -610,22 +627,22 @@
 
     <!-- Thumbnail strip -->
     <div class="carousel-thumbs">
-      <div class="carousel-thumb active" data-thumb="0">
-        <img src="images/orphanage-1.jpg" alt="Thumb 1"/>
-      </div>
-      <div class="carousel-thumb" data-thumb="1">
-        <img src="images/orphanage-2.jpg" alt="Thumb 2"/>
-      </div>
-      <div class="carousel-thumb" data-thumb="2">
-        <img src="images/orphanage-3.jpg" alt="Thumb 3"/>
-      </div>
-      <div class="carousel-thumb" data-thumb="3">
-        <img src="images/orphanage-4.jpg" alt="Thumb 4"/>
-      </div>
+      <button type="button" class="carousel-thumb active" data-thumb="0" aria-label="Show photo 1: SSF Team Delivers Food &amp; Essentials">
+        <img src="images/orphanage-1-thumb.webp" alt="" width="400" height="328" loading="lazy" decoding="async"/>
+      </button>
+      <button type="button" class="carousel-thumb" data-thumb="1" aria-label="Show photo 2: Provisions for Every Child">
+        <img src="images/orphanage-2-thumb.webp" alt="" width="400" height="237" loading="lazy" decoding="async"/>
+      </button>
+      <button type="button" class="carousel-thumb" data-thumb="2" aria-label="Show photo 3: Celebrating with the Children">
+        <img src="images/orphanage-3-thumb.webp" alt="" width="400" height="286" loading="lazy" decoding="async"/>
+      </button>
+      <button type="button" class="carousel-thumb" data-thumb="3" aria-label="Show photo 4: Moments That Matter">
+        <img src="images/orphanage-4-thumb.webp" alt="" width="400" height="279" loading="lazy" decoding="async"/>
+      </button>
     </div>
 
     <!-- Dot indicators -->
-    <div class="carousel-dots">
+    <div class="carousel-dots" aria-hidden="true">
       <div class="carousel-dot active" data-dot="0"></div>
       <div class="carousel-dot" data-dot="1"></div>
       <div class="carousel-dot" data-dot="2"></div>
@@ -666,7 +683,7 @@
     <div class="carousel-main" data-carousel-main>
 
       <div class="carousel-slide active" data-index="0">
-        <img src="images/feed-a-friend-1.jpg" alt="Young men lined up with their new personalised jerseys and celebration cakes"/>
+        <img src="images/feed-a-friend-1.webp" alt="Young men lined up with their new personalised jerseys and celebration cakes" width="1400" height="789" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -681,7 +698,7 @@
       </div>
 
       <div class="carousel-slide" data-index="1">
-        <img src="images/feed-a-friend-2.jpg" alt="SSF volunteer presenting a personalised jersey"/>
+        <img src="images/feed-a-friend-2.webp" alt="SSF volunteer presenting a personalised jersey" width="1000" height="1777" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -696,7 +713,7 @@
       </div>
 
       <div class="carousel-slide" data-index="2">
-        <img src="images/feed-a-friend-3.jpg" alt="SSF representative addressing the room during the celebration"/>
+        <img src="images/feed-a-friend-3.webp" alt="SSF representative addressing the room during the celebration" width="1000" height="1777" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -711,7 +728,7 @@
       </div>
 
       <div class="carousel-slide" data-index="3">
-        <img src="images/feed-a-friend-4.jpg" alt="Community members gathered to receive food packages"/>
+        <img src="images/feed-a-friend-4.webp" alt="Community members gathered to receive food packages" width="1400" height="789" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -726,7 +743,7 @@
       </div>
 
       <div class="carousel-slide" data-index="4">
-        <img src="images/feed-a-friend-5.jpg" alt="A woman receiving a food package from the SSF team"/>
+        <img src="images/feed-a-friend-5.webp" alt="A woman receiving a food package from the SSF team" width="1400" height="789" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -741,7 +758,7 @@
       </div>
 
       <div class="carousel-slide" data-index="5">
-        <img src="images/feed-a-friend-6.jpg" alt="SSF team member handing a food package to a community member"/>
+        <img src="images/feed-a-friend-6.webp" alt="SSF team member handing a food package to a community member" width="1400" height="789" loading="lazy" decoding="async"/>
         <div class="carousel-caption">
           <div class="caption-text">
             <div class="caption-location">
@@ -766,16 +783,16 @@
 
     <!-- Thumbnail strip -->
     <div class="carousel-thumbs">
-      <div class="carousel-thumb active" data-thumb="0"><img src="images/feed-a-friend-1.jpg" alt="Thumb 1"/></div>
-      <div class="carousel-thumb" data-thumb="1"><img src="images/feed-a-friend-2.jpg" alt="Thumb 2"/></div>
-      <div class="carousel-thumb" data-thumb="2"><img src="images/feed-a-friend-3.jpg" alt="Thumb 3"/></div>
-      <div class="carousel-thumb" data-thumb="3"><img src="images/feed-a-friend-4.jpg" alt="Thumb 4"/></div>
-      <div class="carousel-thumb" data-thumb="4"><img src="images/feed-a-friend-5.jpg" alt="Thumb 5"/></div>
-      <div class="carousel-thumb" data-thumb="5"><img src="images/feed-a-friend-6.jpg" alt="Thumb 6"/></div>
+      <button type="button" class="carousel-thumb active" data-thumb="0" aria-label="Show photo 1: New Jerseys, New Smiles"><img src="images/feed-a-friend-1-thumb.webp" alt="" width="400" height="226" loading="lazy" decoding="async"/></button>
+      <button type="button" class="carousel-thumb" data-thumb="1" aria-label="Show photo 2: Presented With Pride"><img src="images/feed-a-friend-2-thumb.webp" alt="" width="400" height="711" loading="lazy" decoding="async"/></button>
+      <button type="button" class="carousel-thumb" data-thumb="2" aria-label="Show photo 3: Words of Encouragement"><img src="images/feed-a-friend-3-thumb.webp" alt="" width="400" height="711" loading="lazy" decoding="async"/></button>
+      <button type="button" class="carousel-thumb" data-thumb="3" aria-label="Show photo 4: Taking It to the Streets"><img src="images/feed-a-friend-4-thumb.webp" alt="" width="400" height="226" loading="lazy" decoding="async"/></button>
+      <button type="button" class="carousel-thumb" data-thumb="4" aria-label="Show photo 5: Delivered With Dignity"><img src="images/feed-a-friend-5-thumb.webp" alt="" width="400" height="226" loading="lazy" decoding="async"/></button>
+      <button type="button" class="carousel-thumb" data-thumb="5" aria-label="Show photo 6: One Family at a Time"><img src="images/feed-a-friend-6-thumb.webp" alt="" width="400" height="226" loading="lazy" decoding="async"/></button>
     </div>
 
     <!-- Dot indicators -->
-    <div class="carousel-dots">
+    <div class="carousel-dots" aria-hidden="true">
       <div class="carousel-dot active" data-dot="0"></div>
       <div class="carousel-dot" data-dot="1"></div>
       <div class="carousel-dot" data-dot="2"></div>
